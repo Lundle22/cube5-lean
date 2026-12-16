@@ -1,0 +1,19 @@
+A draw after every opening in 5 x 5 x 5 tic-tac-toe
+Published by GitHub account Lundle22 (225724254)
+https://github.com/Lundle22/cube5-lean
+Repository ID 1499178032
+
+Source commit 5a19951f72450fe43b0771a2b7396dd3c9234b69
+Proof tree 8af9c610715e7df5da45269cc880e8b5736fd590
+https://github.com/Lundle22/cube5-lean/blob/5a19951f72450fe43b0771a2b7396dd3c9234b69/proof/Cube5/Solved.lean
+Lean 4.19.0 theorem Cube5.Solved.result
+Ordinary play with 125 cells, 109 straight winning lines, and no gravity.
+
+GitHub release v1.0.0 (484742148)
+https://github.com/Lundle22/cube5-lean/releases/tag/v1.0.0
+GitHub publication time 2026-12-16T12:10:25Z
+https://github.com/Lundle22/cube5-lean/releases/download/v1.0.0/Cube5-Lean-Solved.zip
+Asset ID 890303515
+Archive size 186527189 bytes
+SHA-256
+16e07a62fd74977f8d011714cbf25fe5d6bc5ed96c06ec86a371c751920b8279  Cube5-Lean-Solved.zip

@@ -27,6 +27,8 @@ The script checks the manifest, builds 9,603 Lean source files in dependency ord
 
 ## Publication record
 
+GitHub published [release v1.0.0](https://github.com/Lundle22/cube5-lean/releases/tag/v1.0.0) on December 16, 2026 at 12:10:25 UTC. [An independently signed timestamp](receipt/README.md) covers the account name, source commit, and exact archive hash. The [clean rebuild on Linux](https://github.com/Lundle22/cube5-lean/actions/runs/49793393076) checks the same release.
+
 The [original checksum commit](https://github.com/Lundle22/cube5-lean/commit/97306df395400742b587c6442ae5a48669422564) records the exact archive. The [v1.0.0 release](https://github.com/Lundle22/cube5-lean/releases/tag/v1.0.0) includes that archive and its checksum. The files under `proof/` are its extracted contents. GitHub's automatically generated source downloads package this whole repository and have different hashes.
 
 ```text

@@ -12,7 +12,7 @@ X and O take turns marking any empty cell. There is no gravity. The first player
 - [Board geometry](proof/Cube5/Lattice.lean) verifies the line enumeration against straight paths in integer coordinates.
 - [Game rules](proof/Cube5/Game.lean), [forced wins](proof/Cube5/Strategy.lean), [opening values](proof/Cube5/Root.lean), and [legal play](proof/Cube5/PlayToDraw.lean) define what the outcome means.
 - [The audit](proof/Audit.lean) checks the theorem statements and all public Cube5 theorem dependencies. The [original incremental run](proof/VERIFICATION.txt) found only `propext`, `Classical.choice`, and `Quot.sound`.
-- [Fresh rebuilds on GitHub](https://github.com/Lundle22/cube5-lean/actions/workflows/verify.yml) show the status of separate checks using a clean runner.
+- [Fresh builds on GitHub](https://github.com/Lundle22/cube5-lean/actions/workflows/split.yml) check the published sources in parallel and run the original audit.
 
 ## Reproduce the check
 
@@ -27,7 +27,9 @@ The script checks the manifest, builds 9,603 Lean source files in dependency ord
 
 ## Publication record
 
-GitHub published [release v1.0.0](https://github.com/Lundle22/cube5-lean/releases/tag/v1.0.0) on December 16, 2026 at 12:10:25 UTC. [An independently signed timestamp](receipt/README.md) covers the account name, source commit, and exact archive hash. The [clean rebuild on Linux](https://github.com/Lundle22/cube5-lean/actions/runs/49793393076) checks the same release.
+GitHub published [release v1.0.0](https://github.com/Lundle22/cube5-lean/releases/tag/v1.0.0) on December 16, 2026 at 12:10:25 UTC. [An independently signed timestamp](receipt/README.md) covers the account name, source commit, and exact archive hash.
+
+GitHub shut down the [first Linux runner](https://github.com/Lundle22/cube5-lean/actions/runs/49793393076) before it finished. The [parallel workflow](.github/workflows/split.yml) checks the same proof tree against the ZIP and divides the work among seven clean machines. One builds 1,437 shared modules. Five build independent groups. The last checks the hashes of all 9,115 inputs from those jobs, then finishes the remaining 488 files with the original verifier, including the theorem and audit. This workflow uses no compiled files from previous runs.
 
 The [original checksum commit](https://github.com/Lundle22/cube5-lean/commit/97306df395400742b587c6442ae5a48669422564) records the exact archive. The [v1.0.0 release](https://github.com/Lundle22/cube5-lean/releases/tag/v1.0.0) includes that archive and its checksum. The files under `proof/` are its extracted contents. GitHub's automatically generated source downloads package this whole repository and have different hashes.
 

@@ -1,3 +1,4 @@
 proof/** -text
 *.sha256 -text
 receipt/publication.* -text
+ci_setup.sh text eol=lf

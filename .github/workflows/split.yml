@@ -1,0 +1,81 @@
+name: Fresh Lean verification in parallel
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  shared:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Compare every proof file with the original ZIP
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 4 -o "$RUNNER_TEMP/Cube5-Lean-Solved.zip" https://github.com/Lundle22/cube5-lean/releases/download/v1.0.0/Cube5-Lean-Solved.zip
+          python3 check_release.py "$RUNNER_TEMP/Cube5-Lean-Solved.zip"
+      - run: bash ci_setup.sh
+      - run: python3 -B ci_stages.py shared
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: olean-shared
+          path: outgoing/
+          retention-days: 1
+          if-no-files-found: error
+
+  groups:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    needs: shared
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [group1, group2, group3, group4, group5]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: bash ci_setup.sh
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: olean-shared
+          path: objects/
+          digest-mismatch: error
+      - run: python3 -B ci_stages.py ${{ matrix.group }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: olean-${{ matrix.group }}
+          path: outgoing/
+          retention-days: 1
+          if-no-files-found: error
+
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    needs: [shared, groups]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: bash ci_setup.sh
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: olean-*
+          merge-multiple: true
+          path: objects/
+          digest-mismatch: error
+      - name: Check every input and build the final modules with the original verifier
+        run: |
+          set -euo pipefail
+          python3 -B ci_stages.py final --workers 2 | tee "$RUNNER_TEMP/lean-audit.log"
+          {
+            echo "### Fresh Lean verification passed"
+            echo "Original proof tree 8af9c610715e7df5da45269cc880e8b5736fd590"
+            echo '~~~'
+            tail -n 18 "$RUNNER_TEMP/lean-audit.log"
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"

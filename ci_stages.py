@@ -7,7 +7,6 @@ from pathlib import Path
 import os
 import shutil
 import subprocess
-import sys
 import time
 
 from proof import verify
@@ -51,7 +50,10 @@ def partition(graph, sizes):
                 todo.extend(neighbors[path])
         size = sum(44000 + sizes[p] for p in component)
         components.append((size, start, component))
-    stages = {"shared": shared, **{g: set() for g in GROUPS}, "final": final}
+    # Save a checkpoint before compiling the larger shared certificates.
+    late = {p for p in shared if p.stem.startswith(("Late", "Answers"))}
+    second = {p for p in shared if imports[p] & late}
+    stages = {"base": shared - second, "shared": second, **{g: set() for g in GROUPS}, "final": final}
     loads = {g: 0 for g in GROUPS}
     for size, _, component in sorted(components, key=lambda x: (-x[0], x[1])):
         group = min(GROUPS, key=loads.get)
@@ -63,6 +65,8 @@ def partition(graph, sizes):
         raise ValueError("Expected the complete v1.0.0 graph")
     for name, batch in stages.items():
         available = set(graph) if name == "final" else (batch | shared)
+        if name == "base":
+            available = batch
         if any(d not in available for p in batch for d in graph[p]):
             raise ValueError(f"Missing dependency for {name}")
         print(name, len(batch), "modules", sum(sizes[p] for p in batch), "source bytes", flush=True)
@@ -123,7 +127,7 @@ def check_inputs(expected):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("stage", choices=["plan", "shared", *GROUPS, "final"])
+    parser.add_argument("stage", choices=["plan", "base", "shared", *GROUPS, "final"])
     parser.add_argument("--workers", default=4, type=int)
     parser.add_argument("--jobs", default=1, type=int)
     args = parser.parse_args()
@@ -138,7 +142,11 @@ def main():
         args.resume = True
         verify.check(args, graph, DEST)
         return
-    check_inputs(set() if args.stage == "shared" else stages["shared"])
+    prerequisites = {
+        "base": set(),
+        "shared": stages["base"],
+    }
+    check_inputs(prerequisites.get(args.stage, stages["base"] | stages["shared"]))
     build_stage(graph, batch, args.workers, args.jobs)
     (EXPORT / "Cube5").mkdir(parents=True, exist_ok=False)
     for p in sorted(batch):

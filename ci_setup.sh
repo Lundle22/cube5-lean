@@ -8,3 +8,5 @@ tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-compon
 echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
 "$RUNNER_TEMP/lean/bin/lean" --version
 df -h .
+free -h
+cat /sys/fs/cgroup/memory.max || true

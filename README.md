@@ -31,6 +31,8 @@ GitHub published [release v1.0.0](https://github.com/Lundle22/cube5-lean/release
 
 After [two](https://github.com/Lundle22/cube5-lean/actions/runs/49793393076) [interruptions](https://github.com/Lundle22/cube5-lean/actions/runs/49866254327), the [parallel workflow](.github/workflows/split.yml) checks the same proof tree against the ZIP and divides the work among eight clean machines. Two jobs build 1,437 shared modules with a checkpoint after 1,062 files. Five jobs build independent groups. The last checks the hashes of all 9,115 inputs from those jobs, then finishes the remaining 488 files with the original verifier, including the theorem and audit. This workflow uses no compiled files from previous runs.
 
+**Result:** [run 49879716187](https://github.com/Lundle22/cube5-lean/actions/runs/49879716187) passed on December 16, 2026 at 22:30:41 UTC. It matched all 9,623 files to the v1.0.0 ZIP, built all 9,603 Lean files on Linux, and printed `PASS. Lean accepted the unconditional result and the axiom audit.` Its audit output is identical to [the original record](proof/VERIFICATION.txt): 724,713 Cube5 theorem declarations checked, only `propext`, `Classical.choice`, and `Quot.sound`.
+
 The [original checksum commit](https://github.com/Lundle22/cube5-lean/commit/97306df395400742b587c6442ae5a48669422564) records the exact archive. The [v1.0.0 release](https://github.com/Lundle22/cube5-lean/releases/tag/v1.0.0) includes that archive and its checksum. The files under `proof/` are its extracted contents. GitHub's automatically generated source downloads package this whole repository and have different hashes.
 
 ```text

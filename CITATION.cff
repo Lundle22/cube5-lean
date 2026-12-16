@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this proof using the release tag and commit."
+title: "A draw after every opening in 5 × 5 × 5 tic-tac-toe"
+version: 1.0.0
+date-released: 2026-12-16
+authors:
+  - name: "Lundle22"
+    website: "https://github.com/Lundle22"
+repository-code: "https://github.com/Lundle22/cube5-lean"
+url: "https://github.com/Lundle22/cube5-lean/releases/tag/v1.0.0"

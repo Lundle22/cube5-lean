@@ -1,0 +1,107 @@
+import Cube5.QuietSchedule
+import Cube5.QRGrid1_6500
+import Cube5.QRGrid1_6565
+namespace Cube5.QuietPlans
+open NetStamp NetStamp.Rows Delay
+set_option maxHeartbeats 150000000
+set_option maxRecDepth 30000
+set_option exponentiation.threshold 50000
+def device1_6500 : Device := ⟨board1_6500,valid1_6500,by decide +kernel⟩
+def device1_6501 : Device := ⟨board1_6501,valid1_6501,by decide +kernel⟩
+def device1_6502 : Device := ⟨board1_6502,valid1_6502,by decide +kernel⟩
+def device1_6503 : Device := ⟨board1_6503,valid1_6503,by decide +kernel⟩
+def device1_6504 : Device := ⟨board1_6504,valid1_6504,by decide +kernel⟩
+def device1_6505 : Device := ⟨board1_6505,valid1_6505,by decide +kernel⟩
+def device1_6506 : Device := ⟨board1_6506,valid1_6506,by decide +kernel⟩
+def device1_6507 : Device := ⟨board1_6507,valid1_6507,by decide +kernel⟩
+def device1_6508 : Device := ⟨board1_6508,valid1_6508,by decide +kernel⟩
+def device1_6509 : Device := ⟨board1_6509,valid1_6509,by decide +kernel⟩
+def device1_6510 : Device := ⟨board1_6510,valid1_6510,by decide +kernel⟩
+def device1_6511 : Device := ⟨board1_6511,valid1_6511,by decide +kernel⟩
+def device1_6512 : Device := ⟨board1_6512,valid1_6512,by decide +kernel⟩
+def device1_6513 : Device := ⟨board1_6513,valid1_6513,by decide +kernel⟩
+def device1_6514 : Device := ⟨board1_6514,valid1_6514,by decide +kernel⟩
+def device1_6515 : Device := ⟨board1_6515,valid1_6515,by decide +kernel⟩
+def device1_6516 : Device := ⟨board1_6516,valid1_6516,by decide +kernel⟩
+def device1_6517 : Device := ⟨board1_6517,valid1_6517,by decide +kernel⟩
+def device1_6518 : Device := ⟨board1_6518,valid1_6518,by decide +kernel⟩
+def device1_6519 : Device := ⟨board1_6519,valid1_6519,by decide +kernel⟩
+def device1_6520 : Device := ⟨board1_6520,valid1_6520,by decide +kernel⟩
+def device1_6521 : Device := ⟨board1_6521,valid1_6521,by decide +kernel⟩
+def device1_6522 : Device := ⟨board1_6522,valid1_6522,by decide +kernel⟩
+def device1_6523 : Device := ⟨board1_6523,valid1_6523,by decide +kernel⟩
+def device1_6524 : Device := ⟨board1_6524,valid1_6524,by decide +kernel⟩
+def device1_6525 : Device := ⟨board1_6525,valid1_6525,by decide +kernel⟩
+def device1_6526 : Device := ⟨board1_6526,valid1_6526,by decide +kernel⟩
+def device1_6527 : Device := ⟨board1_6527,valid1_6527,by decide +kernel⟩
+def device1_6528 : Device := ⟨board1_6528,valid1_6528,by decide +kernel⟩
+def device1_6529 : Device := ⟨board1_6529,valid1_6529,by decide +kernel⟩
+def device1_6530 : Device := ⟨board1_6530,valid1_6530,by decide +kernel⟩
+def device1_6531 : Device := ⟨board1_6531,valid1_6531,by decide +kernel⟩
+def device1_6532 : Device := ⟨board1_6532,valid1_6532,by decide +kernel⟩
+def device1_6533 : Device := ⟨board1_6533,valid1_6533,by decide +kernel⟩
+def device1_6534 : Device := ⟨board1_6534,valid1_6534,by decide +kernel⟩
+def device1_6535 : Device := ⟨board1_6535,valid1_6535,by decide +kernel⟩
+def device1_6536 : Device := ⟨board1_6536,valid1_6536,by decide +kernel⟩
+def device1_6537 : Device := ⟨board1_6537,valid1_6537,by decide +kernel⟩
+def device1_6538 : Device := ⟨board1_6538,valid1_6538,by decide +kernel⟩
+def device1_6539 : Device := ⟨board1_6539,valid1_6539,by decide +kernel⟩
+def device1_6540 : Device := ⟨board1_6540,valid1_6540,by decide +kernel⟩
+def device1_6541 : Device := ⟨board1_6541,valid1_6541,by decide +kernel⟩
+def device1_6542 : Device := ⟨board1_6542,valid1_6542,by decide +kernel⟩
+def device1_6543 : Device := ⟨board1_6543,valid1_6543,by decide +kernel⟩
+def device1_6544 : Device := ⟨board1_6544,valid1_6544,by decide +kernel⟩
+def device1_6545 : Device := ⟨board1_6545,valid1_6545,by decide +kernel⟩
+def device1_6546 : Device := ⟨board1_6546,valid1_6546,by decide +kernel⟩
+def device1_6547 : Device := ⟨board1_6547,valid1_6547,by decide +kernel⟩
+def device1_6548 : Device := ⟨board1_6548,valid1_6548,by decide +kernel⟩
+def device1_6549 : Device := ⟨board1_6549,valid1_6549,by decide +kernel⟩
+def device1_6550 : Device := ⟨board1_6550,valid1_6550,by decide +kernel⟩
+def device1_6551 : Device := ⟨board1_6551,valid1_6551,by decide +kernel⟩
+def device1_6552 : Device := ⟨board1_6552,valid1_6552,by decide +kernel⟩
+def device1_6553 : Device := ⟨board1_6553,valid1_6553,by decide +kernel⟩
+def device1_6554 : Device := ⟨board1_6554,valid1_6554,by decide +kernel⟩
+def device1_6555 : Device := ⟨board1_6555,valid1_6555,by decide +kernel⟩
+def device1_6556 : Device := ⟨board1_6556,valid1_6556,by decide +kernel⟩
+def device1_6557 : Device := ⟨board1_6557,valid1_6557,by decide +kernel⟩
+def device1_6558 : Device := ⟨board1_6558,valid1_6558,by decide +kernel⟩
+def device1_6559 : Device := ⟨board1_6559,valid1_6559,by decide +kernel⟩
+def device1_6560 : Device := ⟨board1_6560,valid1_6560,by decide +kernel⟩
+def device1_6561 : Device := ⟨board1_6561,valid1_6561,by decide +kernel⟩
+def device1_6562 : Device := ⟨board1_6562,valid1_6562,by decide +kernel⟩
+def device1_6563 : Device := ⟨board1_6563,valid1_6563,by decide +kernel⟩
+def device1_6564 : Device := ⟨board1_6564,valid1_6564,by decide +kernel⟩
+def device1_6565 : Device := ⟨board1_6565,valid1_6565,by decide +kernel⟩
+def device1_6566 : Device := ⟨board1_6566,valid1_6566,by decide +kernel⟩
+def device1_6567 : Device := ⟨board1_6567,valid1_6567,by decide +kernel⟩
+def device1_6568 : Device := ⟨board1_6568,valid1_6568,by decide +kernel⟩
+def device1_6569 : Device := ⟨board1_6569,valid1_6569,by decide +kernel⟩
+def device1_6570 : Device := ⟨board1_6570,valid1_6570,by decide +kernel⟩
+def device1_6571 : Device := ⟨board1_6571,valid1_6571,by decide +kernel⟩
+def device1_6572 : Device := ⟨board1_6572,valid1_6572,by decide +kernel⟩
+def device1_6573 : Device := ⟨board1_6573,valid1_6573,by decide +kernel⟩
+def device1_6574 : Device := ⟨board1_6574,valid1_6574,by decide +kernel⟩
+def device1_6575 : Device := ⟨board1_6575,valid1_6575,by decide +kernel⟩
+def device1_6576 : Device := ⟨board1_6576,valid1_6576,by decide +kernel⟩
+def device1_6577 : Device := ⟨board1_6577,valid1_6577,by decide +kernel⟩
+def device1_6578 : Device := ⟨board1_6578,valid1_6578,by decide +kernel⟩
+def device1_6579 : Device := ⟨board1_6579,valid1_6579,by decide +kernel⟩
+def device1_6580 : Device := ⟨board1_6580,valid1_6580,by decide +kernel⟩
+def device1_6581 : Device := ⟨board1_6581,valid1_6581,by decide +kernel⟩
+def device1_6582 : Device := ⟨board1_6582,valid1_6582,by decide +kernel⟩
+def device1_6583 : Device := ⟨board1_6583,valid1_6583,by decide +kernel⟩
+def device1_6584 : Device := ⟨board1_6584,valid1_6584,by decide +kernel⟩
+def device1_6585 : Device := ⟨board1_6585,valid1_6585,by decide +kernel⟩
+def device1_6586 : Device := ⟨board1_6586,valid1_6586,by decide +kernel⟩
+def device1_6587 : Device := ⟨board1_6587,valid1_6587,by decide +kernel⟩
+def device1_6588 : Device := ⟨board1_6588,valid1_6588,by decide +kernel⟩
+def device1_6589 : Device := ⟨board1_6589,valid1_6589,by decide +kernel⟩
+def device1_6590 : Device := ⟨board1_6590,valid1_6590,by decide +kernel⟩
+def device1_6591 : Device := ⟨board1_6591,valid1_6591,by decide +kernel⟩
+def device1_6592 : Device := ⟨board1_6592,valid1_6592,by decide +kernel⟩
+def device1_6593 : Device := ⟨board1_6593,valid1_6593,by decide +kernel⟩
+def device1_6594 : Device := ⟨board1_6594,valid1_6594,by decide +kernel⟩
+def device1_6595 : Device := ⟨board1_6595,valid1_6595,by decide +kernel⟩
+def device1_6596 : Device := ⟨board1_6596,valid1_6596,by decide +kernel⟩
+def device1_6597 : Device := ⟨board1_6597,valid1_6597,by decide +kernel⟩
+end Cube5.QuietPlans

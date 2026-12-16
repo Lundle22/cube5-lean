@@ -1,0 +1,15 @@
+import Cube5.TriBook
+import Cube5.TriNumeral
+import Cube5.FamilyLate6_98
+import Cube5.FamilyLate6_99
+
+namespace Cube5.TriGrid
+set_option maxRecDepth 8192
+set_option maxHeartbeats 6000000
+
+def cells6_24_63_0 : Nat := gridNum% "60/61/73/82;7,73,23,123,113,98,97,78,77,103,99,95,80,75,53,115,93,90,68,13,3,18,15,17,2/60/61;20,119,73,48,44,123,113,103,53,23,19,15,3,118,78,77,18,115,93,75,40,99,96,90,85,120,95/47/60/61;10,74,59,54,51,29,26,84,79,77,76,117,115,113,103,99,78,75,53,118,93,13,3,19,18,40,15,90,80,85/60,110/61;17,7,2/60/61/104,90,80,23,21,11,3,99,93,77,76,75,16,8,1,116,101,94,87,84,78,53,12,113,112,111,103,89,39,124,120,114,108;35,103,43,38,28,27,30,25/60/61/66/123,53,13,3,118,113,73,23;60/61/92/102;34,23,13,93,87,78,77,53,48,28,3,120,113,112,103,90,89,76,75,51,39,33,9,114,108,105,104,80,35,27,26,25,5,109,84,49,32,30,29/60/61/73;22/60/61,51,21,1,11/86,95,90,73,71,113,103,99,75,74,59,49,38,29,28,118,93,69,44,43,31,27,26,23,13,53,30,25,19,18,3,107,102,78,77,40,15,117,115,76,116,101,111;60,50/61/70,85,80,115,90,73,71,65;60,10/61/110,74,59,54,51,29,26,84,79,77,76,117,115,113,103,99,78,75,53,118,93,13,3,19,18,40,15,90,80,85;46,76,73,51,23,123,122,111,101,121,71/60/61/113;45,16,12,53,13,8,3,73,43,38,28,27,23,48,47,35,25/56/60/61/115;37,106,101,21,13,12,8,3,1,117,116,51,26,18,16,123,118,115,103,93,90,85,78,77,76,53,15,120,108,99,75,43,40,30,28,112,87,38,35/60/61;4,77,76,78,73,53,51,48,26,7,2,74,59,23,19,17,6,3,1,104,54,16,8/60/61;36,103,53,78,77,58,55,76,69,59,51,104,54,27,26,44,29,39,14,114,88/60/61;42/60/61;50,85,80,115,90,65/60,73,71,70/61;41,89,69,59,14,12,8,79,54,49,39,16,9,5,1,106,29,27,6,31,26/47/60/61,23,13,53,3,90,80,78,77,121,116,87,76,75,51,101,81;47/60/61,89,69,59,14,79,54,49,39,29,27,121,116,76,51,31,26,101,41/81,23,13,53,12,8,3,90,80,78,77,16,9,5,1,106,87,75,6"
+
+theorem safe6_24_63_0 : Book [62,64,72,57,67] [63,24,0,91,83,100,52] cells6_24_63_0 :=
+  computed (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_0) (TriGrid.leaf Cube5.FamilyLate.T6_24_63_1)) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_2) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_3) (TriGrid.leaf Cube5.FamilyLate.T6_24_63_4)))) (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_5) (TriGrid.leaf Cube5.FamilyLate.T6_24_63_6)) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_7) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_8) (TriGrid.leaf Cube5.FamilyLate.T6_24_63_9))))) (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_10) (TriGrid.leaf Cube5.FamilyLate.T6_24_63_11)) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_12) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_13) (TriGrid.leaf Cube5.FamilyLate.T6_24_63_14)))) (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_15) (TriGrid.leaf Cube5.FamilyLate.T6_24_63_16)) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_17) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.T6_24_63_18) (TriGrid.leaf Cube5.FamilyLate.T6_24_63_19)))))) (by decide +kernel)
+
+end Cube5.TriGrid

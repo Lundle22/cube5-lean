@@ -1,0 +1,27 @@
+Cube5 formal draw theorem, December 16, 2026
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+The main proof contains 9,601 modules under Cube5 plus a root import and audit.
+Lean accepted every source module in an incremental build. The final environment imports the proofs of both opening branches. The theorem has no remaining strategy parameters.
+The source and dependency scan excluded proof placeholders, custom axiom declarations and native_decide.
+The audit below used Lean.CollectAxioms on the draw theorem and complete result, then on all public Cube5 theorems. It rejected any project axiom and any dependency beyond the three standard axioms.
+A new compilation from an empty build directory is available with the archived verify.py. The authoring run used cached dependencies.
+
+Cube5.Lattice.coordinates :
+  (∀ (p : Cube5.Cell), ∃ x y z, Cube5.Lattice.cell x y z = p) ∧
+    ∀ (x y z i j k : Cube5.Lattice.Digit), Cube5.Lattice.cell x y z = Cube5.Lattice.cell i j k → x = i ∧ y = j ∧ z = k
+Cube5.Solved.geometry :
+  Cube5.lines.Nodup ∧ Cube5.lines.length = 109 ∧ ∀ (a : Cube5.Marks), Cube5.Win a ↔ Cube5.Lattice.Straight a
+Cube5.Solved.center : Cube5.Safe (Cube5.One 62) (Cube5.One 0)
+Cube5.Solved.outside (p : Cube5.Cell) : p ≠ 62 → Cube5.Safe (Cube5.One p) (Cube5.One 62)
+Cube5.Solved.strategy : Cube5.Safe Cube5.Vacant Cube5.Vacant
+Cube5.Solved.draw (p : Cube5.Cell) : Cube5.DrawAt p
+Cube5.Solved.no_forced_win (p : Cube5.Cell) : ¬Cube5.FirstCanForceAfter p ∧ ¬Cube5.SecondCanForceAfter p
+Cube5.Solved.play : ∃ rule, Cube5.PlayToDraw.Nonlosing rule ∧ ∀ (p : Cube5.Cell), Cube5.PlayToDraw.Complete rule p
+Cube5.Solved.result :
+  Cube5.lines.length = 109 ∧
+    (∀ (p : Cube5.Cell), Cube5.DrawAt p) ∧
+      ∃ rule, Cube5.PlayToDraw.Nonlosing rule ∧ ∀ (p : Cube5.Cell), Cube5.PlayToDraw.Complete rule p
+Cube5.Solved.draw uses [propext, Quot.sound, Classical.choice]
+Cube5.Solved.result uses [propext, Quot.sound, Classical.choice]
+Checked 724713 Cube5 theorem declarations. Only standard axioms found.

@@ -1,0 +1,70 @@
+import Cube5.SPushNetFlipPack000
+import Cube5.SPushNetFlipPack001
+import Cube5.SPushNetFlipPack002
+import Cube5.SPushNetFlipPack003
+import Cube5.SPushNetFlipPack004
+import Cube5.SPushNetFlipPack005
+import Cube5.SPushNetFlipPack006
+import Cube5.SPushNetFlipPack007
+import Cube5.SPushNetFlipPack008
+import Cube5.SPushNetFlipPack009
+import Cube5.SPushNetFlipPack010
+import Cube5.SPushNetFlipPack011
+import Cube5.SPushNetFlipPack012
+import Cube5.SPushNetFlipPack013
+import Cube5.SPushNetFlipPack014
+import Cube5.SPushNetFlipPack015
+import Cube5.SPushNetFlipPack016
+import Cube5.SPushNetFlipPack017
+import Cube5.SPushNetFlipPack018
+import Cube5.SPushNetFlipPack019
+import Cube5.SPushNetFlipPack020
+import Cube5.SPushNetFlipPack021
+import Cube5.SPushNetFlipPack022
+import Cube5.SPushNetFlipPack023
+import Cube5.SPushNetFlipPack024
+import Cube5.SPushNetFlipPack025
+import Cube5.SPushNetFlipPack026
+import Cube5.SPushNetFlipPack027
+import Cube5.SPushNetFlipPack028
+import Cube5.SPushNetFlipPack029
+import Cube5.SPushNetFlipPack030
+import Cube5.SPushNetFlipPack031
+import Cube5.SPushNetFlipPack032
+import Cube5.SPushNetFlipPack033
+import Cube5.SPushNetFlipPack034
+import Cube5.SPushNetFlipPack035
+import Cube5.SPushNetFlipPack036
+import Cube5.SPushNetFlipPack037
+import Cube5.SPushNetFlipPack038
+import Cube5.SPushNetFlipPack039
+import Cube5.SPushNetFlipPack040
+import Cube5.SPushNetFlipPack041
+import Cube5.SPushNetFlipPack042
+import Cube5.SPushNetFlipPack043
+import Cube5.SPushNetFlipPack044
+import Cube5.SPushNetFlipPack045
+import Cube5.SPushNetFlipPack046
+import Cube5.SPushNetFlipPack047
+import Cube5.SPushNetFlipPack048
+import Cube5.SPushNetFlipPack049
+import Cube5.SPushNetFlipPack050
+import Cube5.SPushNetFlipPack051
+import Cube5.SPushNetFlipPack052
+import Cube5.SPushNetFlipPack053
+import Cube5.SPushNetFlipPack054
+import Cube5.SPushNetFlipPack055
+import Cube5.SPushNetFlipPack056
+import Cube5.SPushNetFlipPack057
+import Cube5.SPushNetFlipPack058
+import Cube5.SPushNetFlipPack059
+
+noncomputable section
+
+namespace Cube5.SPushNet.FlipSet
+open Network
+
+def recipes : List Plan := (((((FlipPack000.recipes ++ (FlipPack001.recipes ++ FlipPack002.recipes)) ++ ((FlipPack003.recipes ++ FlipPack004.recipes) ++ (FlipPack005.recipes ++ FlipPack006.recipes))) ++ (((FlipPack007.recipes ++ FlipPack008.recipes) ++ (FlipPack009.recipes ++ FlipPack010.recipes)) ++ ((FlipPack011.recipes ++ FlipPack012.recipes) ++ (FlipPack013.recipes ++ FlipPack014.recipes)))) ++ (((FlipPack015.recipes ++ (FlipPack016.recipes ++ FlipPack017.recipes)) ++ ((FlipPack018.recipes ++ FlipPack019.recipes) ++ (FlipPack020.recipes ++ FlipPack021.recipes))) ++ (((FlipPack022.recipes ++ FlipPack023.recipes) ++ (FlipPack024.recipes ++ FlipPack025.recipes)) ++ ((FlipPack026.recipes ++ FlipPack027.recipes) ++ (FlipPack028.recipes ++ FlipPack029.recipes))))) ++ ((((FlipPack030.recipes ++ (FlipPack031.recipes ++ FlipPack032.recipes)) ++ ((FlipPack033.recipes ++ FlipPack034.recipes) ++ (FlipPack035.recipes ++ FlipPack036.recipes))) ++ (((FlipPack037.recipes ++ FlipPack038.recipes) ++ (FlipPack039.recipes ++ FlipPack040.recipes)) ++ ((FlipPack041.recipes ++ FlipPack042.recipes) ++ (FlipPack043.recipes ++ FlipPack044.recipes)))) ++ (((FlipPack045.recipes ++ (FlipPack046.recipes ++ FlipPack047.recipes)) ++ ((FlipPack048.recipes ++ FlipPack049.recipes) ++ (FlipPack050.recipes ++ FlipPack051.recipes))) ++ (((FlipPack052.recipes ++ FlipPack053.recipes) ++ (FlipPack054.recipes ++ FlipPack055.recipes)) ++ ((FlipPack056.recipes ++ FlipPack057.recipes) ++ (FlipPack058.recipes ++ FlipPack059.recipes))))))
+theorem checked : SPushNet.Proven recipes := (SPushNet.append (SPushNet.append (SPushNet.append (SPushNet.append (SPushNet.append FlipPack000.checked (SPushNet.append FlipPack001.checked FlipPack002.checked)) (SPushNet.append (SPushNet.append FlipPack003.checked FlipPack004.checked) (SPushNet.append FlipPack005.checked FlipPack006.checked))) (SPushNet.append (SPushNet.append (SPushNet.append FlipPack007.checked FlipPack008.checked) (SPushNet.append FlipPack009.checked FlipPack010.checked)) (SPushNet.append (SPushNet.append FlipPack011.checked FlipPack012.checked) (SPushNet.append FlipPack013.checked FlipPack014.checked)))) (SPushNet.append (SPushNet.append (SPushNet.append FlipPack015.checked (SPushNet.append FlipPack016.checked FlipPack017.checked)) (SPushNet.append (SPushNet.append FlipPack018.checked FlipPack019.checked) (SPushNet.append FlipPack020.checked FlipPack021.checked))) (SPushNet.append (SPushNet.append (SPushNet.append FlipPack022.checked FlipPack023.checked) (SPushNet.append FlipPack024.checked FlipPack025.checked)) (SPushNet.append (SPushNet.append FlipPack026.checked FlipPack027.checked) (SPushNet.append FlipPack028.checked FlipPack029.checked))))) (SPushNet.append (SPushNet.append (SPushNet.append (SPushNet.append FlipPack030.checked (SPushNet.append FlipPack031.checked FlipPack032.checked)) (SPushNet.append (SPushNet.append FlipPack033.checked FlipPack034.checked) (SPushNet.append FlipPack035.checked FlipPack036.checked))) (SPushNet.append (SPushNet.append (SPushNet.append FlipPack037.checked FlipPack038.checked) (SPushNet.append FlipPack039.checked FlipPack040.checked)) (SPushNet.append (SPushNet.append FlipPack041.checked FlipPack042.checked) (SPushNet.append FlipPack043.checked FlipPack044.checked)))) (SPushNet.append (SPushNet.append (SPushNet.append FlipPack045.checked (SPushNet.append FlipPack046.checked FlipPack047.checked)) (SPushNet.append (SPushNet.append FlipPack048.checked FlipPack049.checked) (SPushNet.append FlipPack050.checked FlipPack051.checked))) (SPushNet.append (SPushNet.append (SPushNet.append FlipPack052.checked FlipPack053.checked) (SPushNet.append FlipPack054.checked FlipPack055.checked)) (SPushNet.append (SPushNet.append FlipPack056.checked FlipPack057.checked) (SPushNet.append FlipPack058.checked FlipPack059.checked))))))
+
+end Cube5.SPushNet.FlipSet

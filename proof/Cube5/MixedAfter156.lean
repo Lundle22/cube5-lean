@@ -1,0 +1,17 @@
+import Cube5.MixedLateQ_5
+import Cube5.MixedLateQ_6
+import Cube5.MixedLateR43_67_115
+import Cube5.MixedLateS_0
+import Cube5.MixedReorder
+import Cube5.TriNumeral
+
+namespace Cube5.Mixed
+open TriGrid
+set_option maxHeartbeats 20000000
+set_option maxRecDepth 16384
+
+def afterBits156 : Nat := gridNum% "47,30,5,114,113,55,50,110,60,58,56,11,10,8,6,57,40,38,36,35,12,7,2,122,46,45,37,32,22/104,103,102/116;43/79/101/109/114,58,56,105,57,47,46,32,8,6,5,45,30,22,7,102,29,25,2,42,27,37,36,89,39;24/47,32,7,70,60,58,57,9,8,55,5,30,29,28,25,46,45,37,27/104,64,59,66,56,54,50,22,12,6,1,61,52,51,26,21,2,102,101;43,29,26,45,25,8,6,57,56,30,5,70,55,69,65,68,18/72/75/89/109/114;41/43,119,69,115,19/79,98,78,95,83/109/114;43,68,18/104,102,101,84,44/115;26/41/83,70,59,56,50,45,37,35,27,92,85,60,57,55,32,30,22,17,2,119,117,39,36,12,10,7,5,118,113,38,13,8,3,103,98,95,88,79,23/90;23/38,37,36/43,117,17,68,44,42,18/72;47,80,59,54,5,99,82,74,57,30,25,49,45,37,32/83,71,61,60,50,22,21,12,1,72,70,56,55,7,6,73,58,8,3,88,78,63,23/104,103,102;22/38,37,36/39,65,60,35,12,10,89,14/47,8,6,29,26,5,30,25,46,45/75,70,58,57,55,82,80,99,81;9,8,6/43,115,68,19,18/72,58,57,55,5,89,88,45,37,36,30,85,54,53,35,60,50,74,70/96,49,48,71,46;26/43,19/67,115/79/90/99;26/43,8,57,38,36,7,45,37,32,25,68,42,40,18/103/115,6,58,56,30,22,5,2,70,55,17,16,65,15;47,28,26,32,27/104,57,8,6,59,42,40,9,114,109,84,44/110,56,30,5,70,55,45,38,37,25,60,35/112;43/98,83,78/106/114/115,82,74,59,47,37,32,8,7,6,2,102,58,57,54,50,45,42,38,36,30,29,27,26,25,17,5,94,92,70,60,55,52,35,28,110,100,90,65;24/43,68,67,18/108/109/115,19;43,41,21,121,116,61,60,50,46,36,16,6,1,71,66,55,30,12,11,85,58,56,22,10,8,5,2,57,38,35,7,45,37,32,25,42,40/79/104,112,108;21,80,30,8,5,6,1/47,86,36,22,7,70,50,12,11,60,58,55,45,25,10,82,57,38,35,37,32/76/104;43/67/115;4,116,80,70,57,50,32,16,5,122,107,82,81,66,65,60,58,55,45,42,38,37,36,35,34,30,29,7,2,114,109,102,92,90,84,69,59,54,53,39,27,26,25,12,10,8,6,94,64,52,28,14,9/96/120"
+theorem afterSafe156 : Book [91,124,93] [20,33,31,0,62] afterBits156 :=
+  computed (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_115) (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_116)) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_117) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_118) (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_119)))) (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_120) (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_121)) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_122) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_123) (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_124))))) (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_125) (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_126)) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_127) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_128) (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_129)))) (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_130) (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_131)) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedQ_132) (TriGrid.join (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedR43_67_115) (TriGrid.leaf Cube5.FamilyLate.MixedLate.orderedS_0)))))) (by decide +kernel)
+
+end Cube5.Mixed

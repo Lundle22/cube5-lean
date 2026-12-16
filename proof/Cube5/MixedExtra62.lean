@@ -1,0 +1,15 @@
+import Cube5.FamilySideAnchorE024
+import Cube5.FamilySideAnchorF000
+import Cube5.MixedReorder
+import Cube5.TriNumeral
+
+namespace Cube5.Mixed
+open TriGrid
+set_option maxHeartbeats 20000000
+set_option maxRecDepth 16384
+
+def extraBits62 : Nat := gridNum% "5/9,49,99,14,24/25/117/123;47,112,117,7,107,32,37,25,30,45,46/96,57,58,61,101,56,66,21,71,48,72/114,14,39;19,92,97,57,82,2,22,10,12,6,7,9,14/29,107,117,72,122,32,47,37,38,39,44/66/94,8,16,4,34;25/7,50,60,77,102,27,37,55,58,32,57,2,12/72,107,117,122,123,45,46,48,120/96;16,1,6/102,22,72,92,97,117,122,52,77/119;5/22,2,17/48/79,4,29;5/66,7,32,57,58,1,76,50,54,65,67,51,56/115,105,110/49,17,92,37,42,46,47/122,2,12,22,97;26,1,76/5/87/119,2,12,50,54,17,92,56,58,7,57,65,67,51,66,32,37,40,42,104,109,105,110,61,21,90,115,15,41;3/67,37,47,2,22,32,57,72,97,107,122,17,117,66,69/94,1,6,10,12,11,86,36,38,29,39,34,64;3/87,57,107,2,102,32,37,112,117,47,122,77,97,86,89/94,1,26,50,52,51,66,56,58,9,59,34,64;64,54,69/72,48,96/112,90,95,85,110,2,102,30,35,25,26,27,37,12,17,7,32,107,117;20,111,116,61,101,1,16,102,122,57,107,5,6,2,7,8,12,21,22/38/60/99,24,49/115;19/37,113,114,10,110,1,6,11,111,2,102,7,57,25,26,27,32,35,36/50/121,105,115,120,122;25/6,2,22,37,38,36,86,10,14,12,16,1,11,7,8/106,92,97,102,117,52,77,72,122,27,47,32,57,107,109/90/70;47,10,60,35,38,2,102,27,37,72,97/53,8,13,25,26,3,28/123;107,50,60,55,58,2,22,7,57,112,117/13,28,53,5,6,3,8/123;47,17,92,112,117,2,12,22,122,7,107,32,37/48,23,73/101,57,58,56,66,61,81,1,26;3,36,38,2,22,4,16,35,60,10,12,8,13/53,85,86,83,88,28,78/99,5,6,20,23,9,14,24,49;13,32,37,100,102,40,42,101,41,73,74,61,71,2,22,56,58,57,107,5,7,8,18/110,105,115/19,112,122,92,117,6,11,16,17;20,49,99,22,24/28,25,26/37,1,6,117,122,57,107,10,14,11,36,27,32,78,83,86,88,60,85,35,38/119,109,114"
+theorem extraSafe62 : Book [124,93] [33,31,0,62] extraBits62 :=
+  computed (reorder (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T1) (TriGrid.leaf Cube5.FamilySide.AnchorE024.T2)) (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T3) (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T4) (TriGrid.leaf Cube5.FamilySide.AnchorE024.T5)))) (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T6) (TriGrid.leaf Cube5.FamilySide.AnchorE024.T7)) (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T8) (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T9) (TriGrid.leaf Cube5.FamilySide.AnchorE024.T10))))) (TriGrid.join (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T11) (TriGrid.leaf Cube5.FamilySide.AnchorE024.T12)) (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T13) (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T14) (TriGrid.leaf Cube5.FamilySide.AnchorE024.T15)))) (TriGrid.join (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorE024.T16) (TriGrid.leaf Cube5.FamilySide.AnchorE024.T17)) (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorF000.T0) (TriGrid.join (TriGrid.leaf Cube5.FamilySide.AnchorF000.T1) (TriGrid.leaf Cube5.FamilySide.AnchorF000.T2))))))) (by decide +kernel)
+
+end Cube5.Mixed

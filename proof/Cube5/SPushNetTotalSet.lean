@@ -1,0 +1,70 @@
+import Cube5.SPushNetTotalPack000
+import Cube5.SPushNetTotalPack001
+import Cube5.SPushNetTotalPack002
+import Cube5.SPushNetTotalPack003
+import Cube5.SPushNetTotalPack004
+import Cube5.SPushNetTotalPack005
+import Cube5.SPushNetTotalPack006
+import Cube5.SPushNetTotalPack007
+import Cube5.SPushNetTotalPack008
+import Cube5.SPushNetTotalPack009
+import Cube5.SPushNetTotalPack010
+import Cube5.SPushNetTotalPack011
+import Cube5.SPushNetTotalPack012
+import Cube5.SPushNetTotalPack013
+import Cube5.SPushNetTotalPack014
+import Cube5.SPushNetTotalPack015
+import Cube5.SPushNetTotalPack016
+import Cube5.SPushNetTotalPack017
+import Cube5.SPushNetTotalPack018
+import Cube5.SPushNetTotalPack019
+import Cube5.SPushNetTotalPack020
+import Cube5.SPushNetTotalPack021
+import Cube5.SPushNetTotalPack022
+import Cube5.SPushNetTotalPack023
+import Cube5.SPushNetTotalPack024
+import Cube5.SPushNetTotalPack025
+import Cube5.SPushNetTotalPack026
+import Cube5.SPushNetTotalPack027
+import Cube5.SPushNetTotalPack028
+import Cube5.SPushNetTotalPack029
+import Cube5.SPushNetTotalPack030
+import Cube5.SPushNetTotalPack031
+import Cube5.SPushNetTotalPack032
+import Cube5.SPushNetTotalPack033
+import Cube5.SPushNetTotalPack034
+import Cube5.SPushNetTotalPack035
+import Cube5.SPushNetTotalPack036
+import Cube5.SPushNetTotalPack037
+import Cube5.SPushNetTotalPack038
+import Cube5.SPushNetTotalPack039
+import Cube5.SPushNetTotalPack040
+import Cube5.SPushNetTotalPack041
+import Cube5.SPushNetTotalPack042
+import Cube5.SPushNetTotalPack043
+import Cube5.SPushNetTotalPack044
+import Cube5.SPushNetTotalPack045
+import Cube5.SPushNetTotalPack046
+import Cube5.SPushNetTotalPack047
+import Cube5.SPushNetTotalPack048
+import Cube5.SPushNetTotalPack049
+import Cube5.SPushNetTotalPack050
+import Cube5.SPushNetTotalPack051
+import Cube5.SPushNetTotalPack052
+import Cube5.SPushNetTotalPack053
+import Cube5.SPushNetTotalPack054
+import Cube5.SPushNetTotalPack055
+import Cube5.SPushNetTotalPack056
+import Cube5.SPushNetTotalPack057
+import Cube5.SPushNetTotalPack058
+import Cube5.SPushNetTotalPack059
+
+noncomputable section
+
+namespace Cube5.SPushNet.TotalSet
+open Network
+
+def recipes : List Plan := (((((TotalPack000.recipes ++ (TotalPack001.recipes ++ TotalPack002.recipes)) ++ ((TotalPack003.recipes ++ TotalPack004.recipes) ++ (TotalPack005.recipes ++ TotalPack006.recipes))) ++ (((TotalPack007.recipes ++ TotalPack008.recipes) ++ (TotalPack009.recipes ++ TotalPack010.recipes)) ++ ((TotalPack011.recipes ++ TotalPack012.recipes) ++ (TotalPack013.recipes ++ TotalPack014.recipes)))) ++ (((TotalPack015.recipes ++ (TotalPack016.recipes ++ TotalPack017.recipes)) ++ ((TotalPack018.recipes ++ TotalPack019.recipes) ++ (TotalPack020.recipes ++ TotalPack021.recipes))) ++ (((TotalPack022.recipes ++ TotalPack023.recipes) ++ (TotalPack024.recipes ++ TotalPack025.recipes)) ++ ((TotalPack026.recipes ++ TotalPack027.recipes) ++ (TotalPack028.recipes ++ TotalPack029.recipes))))) ++ ((((TotalPack030.recipes ++ (TotalPack031.recipes ++ TotalPack032.recipes)) ++ ((TotalPack033.recipes ++ TotalPack034.recipes) ++ (TotalPack035.recipes ++ TotalPack036.recipes))) ++ (((TotalPack037.recipes ++ TotalPack038.recipes) ++ (TotalPack039.recipes ++ TotalPack040.recipes)) ++ ((TotalPack041.recipes ++ TotalPack042.recipes) ++ (TotalPack043.recipes ++ TotalPack044.recipes)))) ++ (((TotalPack045.recipes ++ (TotalPack046.recipes ++ TotalPack047.recipes)) ++ ((TotalPack048.recipes ++ TotalPack049.recipes) ++ (TotalPack050.recipes ++ TotalPack051.recipes))) ++ (((TotalPack052.recipes ++ TotalPack053.recipes) ++ (TotalPack054.recipes ++ TotalPack055.recipes)) ++ ((TotalPack056.recipes ++ TotalPack057.recipes) ++ (TotalPack058.recipes ++ TotalPack059.recipes))))))
+theorem checked : SPushNet.Proven recipes := (SPushNet.append (SPushNet.append (SPushNet.append (SPushNet.append (SPushNet.append TotalPack000.checked (SPushNet.append TotalPack001.checked TotalPack002.checked)) (SPushNet.append (SPushNet.append TotalPack003.checked TotalPack004.checked) (SPushNet.append TotalPack005.checked TotalPack006.checked))) (SPushNet.append (SPushNet.append (SPushNet.append TotalPack007.checked TotalPack008.checked) (SPushNet.append TotalPack009.checked TotalPack010.checked)) (SPushNet.append (SPushNet.append TotalPack011.checked TotalPack012.checked) (SPushNet.append TotalPack013.checked TotalPack014.checked)))) (SPushNet.append (SPushNet.append (SPushNet.append TotalPack015.checked (SPushNet.append TotalPack016.checked TotalPack017.checked)) (SPushNet.append (SPushNet.append TotalPack018.checked TotalPack019.checked) (SPushNet.append TotalPack020.checked TotalPack021.checked))) (SPushNet.append (SPushNet.append (SPushNet.append TotalPack022.checked TotalPack023.checked) (SPushNet.append TotalPack024.checked TotalPack025.checked)) (SPushNet.append (SPushNet.append TotalPack026.checked TotalPack027.checked) (SPushNet.append TotalPack028.checked TotalPack029.checked))))) (SPushNet.append (SPushNet.append (SPushNet.append (SPushNet.append TotalPack030.checked (SPushNet.append TotalPack031.checked TotalPack032.checked)) (SPushNet.append (SPushNet.append TotalPack033.checked TotalPack034.checked) (SPushNet.append TotalPack035.checked TotalPack036.checked))) (SPushNet.append (SPushNet.append (SPushNet.append TotalPack037.checked TotalPack038.checked) (SPushNet.append TotalPack039.checked TotalPack040.checked)) (SPushNet.append (SPushNet.append TotalPack041.checked TotalPack042.checked) (SPushNet.append TotalPack043.checked TotalPack044.checked)))) (SPushNet.append (SPushNet.append (SPushNet.append TotalPack045.checked (SPushNet.append TotalPack046.checked TotalPack047.checked)) (SPushNet.append (SPushNet.append TotalPack048.checked TotalPack049.checked) (SPushNet.append TotalPack050.checked TotalPack051.checked))) (SPushNet.append (SPushNet.append (SPushNet.append TotalPack052.checked TotalPack053.checked) (SPushNet.append TotalPack054.checked TotalPack055.checked)) (SPushNet.append (SPushNet.append TotalPack056.checked TotalPack057.checked) (SPushNet.append TotalPack058.checked TotalPack059.checked))))))
+
+end Cube5.SPushNet.TotalSet
